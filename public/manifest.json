@@ -1,0 +1,8 @@
+{
+  "name": "Notes App - PIN Lookup",
+  "short_name": "NotesApp",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0ea5a4"
+}
