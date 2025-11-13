@@ -47,21 +47,21 @@ Each can be given either `read` or `edit` access.
 ## Folder Structure
 ```
 src/
-api/pincode.js
-components/
-Register.jsx
-AddressForm.jsx
-NoteForm.jsx
-NotesList.jsx
-pages/
-Home.jsx
-Dashboard.jsx
-utils/storage.js
-App.jsx
-main.jsx
-index.css
-public/
-manifest.json
+  api/pincode.js
+  components/
+    Register.jsx
+    AddressForm.jsx
+    NoteForm.jsx
+    NotesList.jsx
+  pages/
+    Home.jsx
+    Dashboard.jsx
+  utils/storage.js
+  App.jsx
+  main.jsx
+  index.css
+  public/
+    manifest.json
 ```
 
 ---
